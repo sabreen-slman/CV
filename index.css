@@ -1,0 +1,123 @@
+*{
+    margin: 0; padding: 0;
+    font-family: 'montserrat',sans-serif;
+}
+
+body {
+    background-image: linear-gradient(#b1afaf);
+    height: 122vh;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.uzr{
+    background-color: #f8fafc;
+    height: auto;
+    width: 650px;
+    position: absolute;
+    left: 30%;
+    top: 30px;   
+}
+
+
+.gat{
+    
+    color: #FFFFFF;
+     width: 450px;
+    float: left;
+}
+
+.ph .words{
+    line-height: 1.5;
+}
+
+
+
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    color: #ffffff;
+    background-color: #050d1b;
+    
+}
+
+.header figure fieldset{
+    box-sizing: none;
+    box-shadow: none;
+}
+
+
+
+
+ .header  img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%; 
+    text-align: right ;
+    justify-content:space-between;
+     
+    
+}
+
+.text{
+    
+    color: #252f3d;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 15px; padding: 15px;
+    background-position: 12;
+    margin-top: 3;
+    
+}
+
+
+
+
+
+
+
+h3{
+    color: #06101e;
+    padding: 10;
+    
+}
+#table tbody tr td{
+    padding:15px 20PX; 
+}
+#wh{
+    
+    font-display: block;
+}
+
+footer{
+    background-color: #06101e;
+}
+footer h3{
+    color: #ffff;
+}
+#pp{
+    text-align: left;
+}
+
+#pp ul li a{
+    color: #ffffff;
+    padding:15px 20px ;
+   
+}
+#pp ul{
+    list-style: none;
+}
+
+
+
+#pp ul li a:hover{
+ border-bottom: 2px solid #f2f2f2;
+ 
+}
+
+
+
+
